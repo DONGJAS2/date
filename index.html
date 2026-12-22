@@ -2,12 +2,62 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0QV7EM7R7E"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0QV7EM7R7E');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9264947296424606" crossorigin="anonymous"></script>
-</head><body><header><h1>날짜·시간 계산기</h1><p>복잡한 날짜 계산을 한곳에서 간편하게.</p><nav><a href="https://calcmoa24.com/">계산모아24 홈</a><a href="#dd">디데이</a><a href="#diff">날짜 차이</a><a href="#age">만 나이</a><a href="#anni">기념일</a><a href="#add">날짜 이동</a><a href="#work">근무시간</a></nav></header><main>
+<link rel="canonical" href="https://date.calcmoa24.com/"><style>
+.cm-read,.cm-links{box-sizing:border-box;max-width:880px;width:calc(100% - 32px);margin:20px auto 26px;grid-column:1/-1;text-align:left;color:#183047;font:1rem/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.cm-read{padding:clamp(18px,4vw,32px);border:1px solid #d5e1e9;border-radius:16px;background:#fff}
+.cm-read .cm-kicker,.cm-links strong{display:block;color:#08645c;font-size:.87rem;font-weight:760;letter-spacing:.025em}
+.cm-read h2{font-size:clamp(1.26rem,3.6vw,1.55rem);font-weight:780;color:#132d47;margin:6px 0 14px;line-height:1.45;letter-spacing:-.035em}
+.cm-read p{font-size:1rem;line-height:1.8;color:#293f53;margin:10px 0 14px}
+.cm-read .cm-sum{background:#edf8f5;color:#134944;padding:16px 18px;border-left:4px solid #168276;border-radius:2px 10px 10px 2px;font-weight:600;font-variant-numeric:tabular-nums}
+.cm-read details{margin:18px 0 0;border-top:1px solid #dbe5e9;padding:14px 0 0}
+.cm-read summary{cursor:pointer;font-weight:740;line-height:1.6;color:#123556}
+.cm-read a,.cm-links a{font-size:.95rem;color:#13528a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.cm-read .cm-source{margin-bottom:0;font-size:.93rem}
+.cm-read button.cm-try{border-radius:9px;line-height:1.5;border:1px solid #066c65;display:inline-block;cursor:pointer;font-size:1rem;width:auto;color:white;background:#066c65;margin:3px 0;padding:10px 18px;font-weight:700}
+.cm-links{border-top:1px solid #c6d6e0;padding:18px 4px 0}
+.cm-links a{display:inline-block;margin:4px 17px 6px 0;padding:4px 0}
+.cm-links .cm-home{font-weight:700;color:#163954}
+.cm-top{display:block;font-weight:650;font-size:.96rem;color:inherit;text-underline-offset:3px;margin-bottom:6px}
+.cm-back{display:block;margin:4px 0 12px;font-size:.95rem;color:#16538a}
+.cm-read a:focus-visible,.cm-try:focus-visible,.cm-links a:focus-visible{outline:3px solid #dd8111;outline-offset:3px}
+.cm-read,.cm-links,section,form{scroll-margin-top:20px}
+.cm-read [hidden]{display:none!important}
+@media(max-width:560px){.cm-read,.cm-links{width:calc(100% - 24px)}.cm-links a{display:block}.cm-read .cm-sum{padding:14px}}
+</style></head><body><header><h1>날짜·시간 계산기</h1><p>복잡한 날짜 계산을 한곳에서 간편하게.</p><nav><a href="https://calcmoa24.com/">계산모아24 홈</a><a href="#dd">디데이</a><a href="#diff">날짜 차이</a><a href="#age">만 나이</a><a href="#anni">기념일</a><a href="#add">날짜 이동</a><a href="#work">근무시간</a></nav></header><main><a class="cm-back" style="grid-column:1/-1" href="#case">계산 사례로 사용법 보기</a>
 <section id="dd"><h2>디데이 계산기</h2><label>목표 날짜<input type="date" id="target"></label><output id="r1" aria-live="polite"></output><small>오늘을 D-Day 기준으로 계산합니다.</small></section>
 <section id="diff"><h2>날짜 차이 계산기</h2><label>시작일<input type="date" id="start"></label><label>종료일<input type="date" id="end"></label><output id="r2" aria-live="polite"></output><small>경과 일수는 시작일을 제외합니다.</small></section>
 <section id="age"><h2>만 나이 계산기</h2><label>생년월일<input type="date" id="birth" value="2000-01-01"></label><label>기준일<input type="date" id="ref"></label><output id="r3" aria-live="polite"></output></section>
 <section id="anni"><h2>기념일 계산기</h2><label>처음 만난 날짜<input type="date" id="first"></label><output id="r4" aria-live="polite"></output><small>시작일을 1일째로 계산합니다.</small></section>
 <section id="add"><h2>날짜 더하기·빼기</h2><label>기준 날짜<input type="date" id="base"></label><label>이동할 일수 (음수는 이전 날짜)<input type="number" id="days" value="30" min="-100000" max="100000" step="1"></label><output id="r5" aria-live="polite"></output></section>
-<section id="work"><h2>근무시간 계산기</h2><label>출근 시간<input type="time" id="in" value="09:00"></label><label>퇴근 시간<input type="time" id="out" value="18:00"></label><label>휴게시간 (분)<input type="number" id="rest" min="0" max="1440" value="60"></label><output id="r6" aria-live="polite"></output><small>퇴근 시간이 출근보다 이르면 다음 날 퇴근으로 계산합니다. 동일 시간은 0시간입니다.</small></section></main><footer><p>계산 기준: 날짜는 달력상의 일수, 만 나이는 생일 경과 여부를 기준으로 합니다. 근무시간은 단순 시간 차이이며 법정 수당 계산이 아닙니다.</p><p>계산기 입력값은 브라우저에서 처리하며 계산 코드에서 서버로 전송하지 않습니다. Google Analytics 및 Google AdSense는 방문 통계와 광고 제공을 위해 쿠키 및 접속 정보를 처리할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 데이터 처리 안내</a></p></footer><script>
+<section id="work"><h2>근무시간 계산기</h2><label>출근 시간<input type="time" id="in" value="09:00"></label><label>퇴근 시간<input type="time" id="out" value="18:00"></label><label>휴게시간 (분)<input type="number" id="rest" min="0" max="1440" value="60"></label><output id="r6" aria-live="polite"></output><small>퇴근 시간이 출근보다 이르면 다음 날 퇴근으로 계산합니다. 동일 시간은 0시간입니다.</small></section><article class="cm-read" id="case" aria-labelledby="cm-title">
+  <span class="cm-kicker">계산 사례</span><h2 id="cm-title">밤에 출근해 다음 날 퇴근한 시간 기록하기</h2>
+  <p>밤 10시 40분에 출근해 다음 날 오전 6시 10분에 퇴근했다고 가정합니다. 근무시간 계산기에 두 시각을 넣고, 자정 전 15분과 새벽 20분을 쉬었다면 휴게시간 칸에 합계 35를 입력하세요.</p><p class="cm-sum">자정까지 1시간 20분, 자정부터 퇴근까지 6시간 10분입니다. 합계 450분에서 휴게시간 35분을 빼면 415분, 즉 6시간 55분입니다. 소수 시간으로 옮길 때는 415를 60으로 나눈 약 6.92시간을 씁니다.</p>
+  <button class="cm-try" id="cm-demo" type="button" hidden>예시 값으로 계산하기</button>
+  <p>날짜 차이에서 같은 구간을 조회하면 경과 1일, 양쪽 포함 2일이 나옵니다. 두 날짜에 걸쳐 일한 한 번의 근무입니다.</p><details open><summary>출퇴근 시각을 똑같이 입력하면 하루 근무로 계산되나요?</summary><p>같은 시각은 0시간으로 처리합니다. 24시간 이상인 기록은 구간을 나눠 각각 계산하고 각 구간의 휴게시간만 한 번씩 빼세요.</p></details></article><div class="cm-links" role="navigation" aria-label="관련 계산기"><strong>함께 쓰면 좋은 계산기</strong><a href="https://sleep.calcmoa24.com/">수면시간·기상시간 계산기</a><a href="https://salary.calcmoa24.com/">월급·연봉 실수령액 계산기</a><br><a class="cm-home" href="https://calcmoa24.com/#tools">전체 계산기 보기</a><a href="https://calcmoa24.com/#guides">생활 속 계산 사례</a><a href="https://calcmoa24.com/#privacy">개인정보 및 광고 안내</a></div></main><footer><p>계산 기준: 날짜는 달력상의 일수, 만 나이는 생일 경과 여부를 기준으로 합니다. 근무시간은 단순 시간 차이이며 법정 수당 계산이 아닙니다.</p><p>계산기 입력값은 브라우저에서 처리하며 계산 코드에서 서버로 전송하지 않습니다. Google Analytics 및 Google AdSense는 방문 통계와 광고 제공을 위해 쿠키 및 접속 정보를 처리할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 데이터 처리 안내</a></p></footer><script>
 const $=id=>document.getElementById(id), day=86400000;const now=new Date();const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');const parse=s=>Date.parse(s+'T00:00:00Z');const val=id=>parse($(id).value);const fmt=t=>Number.isFinite(t)&&Math.abs(t)<=8640000000000000?new Date(t).toISOString().split('T')[0]:'날짜 범위 초과';const put=(id,s)=>$(id).textContent=s;for(const id of ['target','start','end','ref','first','base'])$(id).value=today;
-function calc(){let d=(val('target')-parse(today))/day;put('r1',!Number.isFinite(d)?'날짜를 입력하세요':d===0?'D-Day (오늘)':d>0?'D-'+d:'D+'+(-d));let n=(val('end')-val('start'))/day;put('r2',!Number.isFinite(n)?'날짜를 입력하세요':n<0?'종료일은 시작일 이후여야 합니다':`경과 ${n}일 / 양쪽 포함 ${n+1}일`);let b=new Date(val('birth')),r=new Date(val('ref'));let age=r.getUTCFullYear()-b.getUTCFullYear();if(r.getUTCMonth()<b.getUTCMonth()||(r.getUTCMonth()===b.getUTCMonth()&&r.getUTCDate()<b.getUTCDate()))age--;put('r3',!Number.isFinite(age)||r<b?'올바른 생년월일과 기준일을 입력하세요':`만 ${age}세`);let f=val('first');put('r4',Number.isFinite(f)?[100,200,365,500,1000].map(n=>`${n}일: ${fmt(f+(n-1)*day)}`).join('\n'):'날짜를 입력하세요');let k=$('days').valueAsNumber;put('r5',Number.isInteger(k)&&Math.abs(k)<=100000&&Number.isFinite(val('base'))?fmt(val('base')+k*day):'올바른 날짜와 정수 일수를 입력하세요');let mins=s=>{let a=s.split(':').map(Number);return a.length===2?a[0]*60+a[1]:NaN};let t=mins($('out').value)-mins($('in').value);if(t<0)t+=1440;let rest=$('rest').valueAsNumber;let net=t-rest;put('r6',!Number.isFinite(net)||!Number.isInteger(rest)||rest<0||net<0?'시간과 휴게시간을 확인하세요':`실근무 ${Math.floor(net/60)}시간 ${net%60}분`)}document.addEventListener('input',calc);calc();</script></body></html>
+function calc(){let d=(val('target')-parse(today))/day;put('r1',!Number.isFinite(d)?'날짜를 입력하세요':d===0?'D-Day (오늘)':d>0?'D-'+d:'D+'+(-d));let n=(val('end')-val('start'))/day;put('r2',!Number.isFinite(n)?'날짜를 입력하세요':n<0?'종료일은 시작일 이후여야 합니다':`경과 ${n}일 / 양쪽 포함 ${n+1}일`);let b=new Date(val('birth')),r=new Date(val('ref'));let age=r.getUTCFullYear()-b.getUTCFullYear();if(r.getUTCMonth()<b.getUTCMonth()||(r.getUTCMonth()===b.getUTCMonth()&&r.getUTCDate()<b.getUTCDate()))age--;put('r3',!Number.isFinite(age)||r<b?'올바른 생년월일과 기준일을 입력하세요':`만 ${age}세`);let f=val('first');put('r4',Number.isFinite(f)?[100,200,365,500,1000].map(n=>`${n}일: ${fmt(f+(n-1)*day)}`).join('\n'):'날짜를 입력하세요');let k=$('days').valueAsNumber;put('r5',Number.isInteger(k)&&Math.abs(k)<=100000&&Number.isFinite(val('base'))?fmt(val('base')+k*day):'올바른 날짜와 정수 일수를 입력하세요');let mins=s=>{let a=s.split(':').map(Number);return a.length===2?a[0]*60+a[1]:NaN};let t=mins($('out').value)-mins($('in').value);if(t<0)t+=1440;let rest=$('rest').valueAsNumber;let net=t-rest;put('r6',!Number.isFinite(net)||!Number.isInteger(rest)||rest<0||net<0?'시간과 휴게시간을 확인하세요':`실근무 ${Math.floor(net/60)}시간 ${net%60}분`)}document.addEventListener('input',calc);calc();</script><script>
+(function(){
+const example=["#work", {"in": "22:40", "out": "06:10", "rest": 35}];
+const host=document.querySelector(example[0]),data=example[1],go=document.getElementById('cm-demo');
+if(!host||!go)return;
+const inputs=[...host.querySelectorAll('input,select,textarea')];
+const fields=Object.keys(data).map(k=>Array.isArray(data)?inputs[Number(k)]:k.startsWith('@')?host.querySelector('[name="'+k.slice(1)+'"]'):document.getElementById(k));
+if(fields.some(x=>!x))return;
+go.hidden=false;
+let prev=null;
+const apply=values=>{
+fields.forEach((f,i)=>{
+ if(f.type==='checkbox')f.checked=values[i];else f.value=values[i];
+ for(const ev of ['input','change']) f.dispatchEvent(new Event(ev,{bubbles:true}));
+});
+if(host.tagName==='FORM'&&host.checkValidity())host.requestSubmit();
+};
+go.addEventListener('click',()=>{
+const before=fields.map(f=>f.type==='checkbox'?f.checked:f.value);
+apply(prev||Object.values(data));
+prev=prev?null:before;
+go.textContent=prev?'예시 적용 전 값으로 복원':'예시 값으로 계산하기';
+host.scrollIntoView({block:'start'});
+});
+})();
+</script></body></html>
